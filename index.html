@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Consulta de Empresas CNPJ</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<h1>Consulta de Empresas CNPJ</h1>
+
+<div class="busca">
+<input type="text" id="cnpjInput" placeholder="Digite o CNPJ">
+<button id="btnBuscar">Consultar</button>
+</div>
+
+<div class="filtro">
+<input type="text" id="filtroInput" placeholder="Filtrar empresas carregadas">
+</div>
+
+<p id="status"></p>
+
+<div class="container">
+
+<div class="lista">
+<h2>Empresas</h2>
+<ul id="listaEmpresas"></ul>
+</div>
+
+<div class="detalhe">
+<h2>Detalhes do Cadastro</h2>
+<div id="detalheEmpresa">
+Selecione uma empresa
+</div>
+</div>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
